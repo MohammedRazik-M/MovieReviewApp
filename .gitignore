@@ -1,0 +1,26 @@
+# Ignore IDE and workspace settings
+.idea/
+.vscode/
+
+# Maven/Gradle
+target/
+*.log
+*.class
+*.jar
+*.war
+*.ear
+
+# Project-specific folders not to be tracked
+.mvn/
+demo/
+
+# Local env/config files
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Backup, cache, temp
+*.tmp
+*.bak
